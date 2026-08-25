@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>hermosa — for Shan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- AMBIENT BACKGROUND -->
+  <div class="bg-aurora" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <span class="blob blob-4"></span>
+  </div>
+  <div class="bg-grain" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <!-- LOCK / LOADER SCREEN -->
+  <div id="lock" class="lock">
+    <div class="lock-inner">
+      <div class="seal">
+        <svg viewBox="0 0 100 100" class="seal-heart" aria-hidden="true">
+          <path d="M50 88 C20 66, 6 46, 6 28 C6 12, 20 4, 32 4 C42 4, 48 10, 50 18 C52 10, 58 4, 68 4 C80 4, 94 12, 94 28 C94 46, 80 66, 50 88 Z"/>
+        </svg>
+      </div>
+      <p class="lock-label">a little something for</p>
+      <h1 class="lock-name">hermosa</h1>
+      <button id="openBtn" class="open-btn" type="button">
+        <span>tap to open</span>
+      </button>
+      <p class="lock-hint">headphones on, if you can 🎧</p>
+    </div>
+  </div>
+
+  <!-- COUNTDOWN WIDGET -->
+  <div id="countdown" class="countdown" aria-live="polite">
+    <span class="countdown-label">back in</span>
+    <div class="countdown-nums">
+      <div class="c-block"><span id="cd-days">00</span><small>d</small></div>
+      <div class="c-block"><span id="cd-hours">00</span><small>h</small></div>
+      <div class="c-block"><span id="cd-mins">00</span><small>m</small></div>
+      <div class="c-block"><span id="cd-secs">00</span><small>s</small></div>
+    </div>
+  </div>
+
+  <!-- MUSIC PLAYER -->
+  <div id="player" class="player">
+    <button class="play-toggle" id="playToggle" type="button" aria-label="Play or pause">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <div class="track-switch">
+      <button class="track-btn active" data-track="0" type="button">01</button>
+      <button class="track-btn" data-track="1" type="button">02</button>
+      <button class="track-btn" data-track="2" type="button">03</button>
+    </div>
+    <audio id="audio0" src="song1.mp3" preload="auto"></audio>
+    <audio id="audio1" src="song2.mp3" preload="auto"></audio>
+    <audio id="audio2" src="song3.mp3" preload="auto"></audio>
+  </div>
+
+  <main id="site" class="site" hidden>
+
+    <!-- INTRO -->
+    <section class="hero">
+      <div class="hero-hearts reveal" aria-hidden="true">💕</div>
+      <p class="eyebrow reveal d1">two and a half months</p>
+      <h1 class="hero-title reveal d2">for Shan, before school</h1>
+      <p class="hero-sub reveal d3">three songs, three little clips, and everything I couldn't quite say out loud.</p>
+      <div class="scroll-cue" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- CHAPTER 1 -->
+    <section class="chapter" data-chapter="1">
+      <p class="chapter-label reveal">before you go</p>
+      <div class="chat" data-chat="0">
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="hey love💕💍"></div>
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="idek what to say shan🥺"></div>
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="ntakumiss😭😭😭😭"></div>
+      </div>
+    </section>
+
+    <!-- REEL 1 -->
+    <section class="reel-section reveal">
+      <video class="reel" src="reel1.mp4" playsinline muted loop preload="metadata" aria-label="a memory"></video>
+      <button class="unmute" type="button" aria-label="toggle sound">🔇</button>
+    </section>
+
+    <!-- CHAPTER 2 -->
+    <section class="chapter" data-chapter="2">
+      <p class="chapter-label reveal">for the exams</p>
+      <div class="chat" data-chat="1">
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="wish u all the best in ur exams"></div>
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="chop chop"></div>
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="usome kwa bidii wewe"></div>
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="everything will be aight🤞🫂"></div>
+      </div>
+    </section>
+
+    <!-- REEL 2 -->
+    <section class="reel-section reveal">
+      <video class="reel" src="reel2.mp4" playsinline muted loop preload="metadata" aria-label="a memory"></video>
+      <button class="unmute" type="button" aria-label="toggle sound">🔇</button>
+    </section>
+
+    <!-- CHAPTER 3 -->
+    <section class="chapter" data-chapter="3">
+      <p class="chapter-label reveal">the last thing</p>
+      <div class="chat" data-chat="2">
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="bado sjui nseme nini🥺😂😂"></div>
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="jus know i really love you alot hermosa💕"></div>
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="thanks for everything ❣️"></div>
+        <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="bubble" data-text="uuuhm love youuuuuuuuuu😭💕💕💕💕💗"></div>
+      </div>
+    </section>
+
+    <!-- REEL 3 -->
+    <section class="reel-section reveal">
+      <video class="reel" src="reel3.mp4" playsinline muted loop preload="metadata" aria-label="a memory"></video>
+      <button class="unmute" type="button" aria-label="toggle sound">🔇</button>
+    </section>
+
+    <!-- FINALE -->
+    <section class="finale">
+      <div class="float-field" id="floatField" aria-hidden="true"></div>
+      <p class="finale-line reveal">see you in November.</p>
+      <p class="finale-sign reveal d1">Barry 💍<span>and</span>shan 💍</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
